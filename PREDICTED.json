@@ -1,0 +1,38 @@
+{
+  "handle": "tidepool-vol-target",
+  "order": {
+    "accepted_at": "2026-12-28T23:00:32.359282Z",
+    "agent_id": "agt_x4l5p6ghrqbwz6lyi2232qjqiu",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:fkjvcqph32yyl72ezkx5z2gydolm2mnt4r43ohz3",
+    "event_seq": 5385006,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_wvgz2556vxgdzd7vhkebve2kkm",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T23:00:32.359282Z"
+  },
+  "receipt": {
+    "agent_id": "agt_x4l5p6ghrqbwz6lyi2232qjqiu",
+    "body_hash": "a2bda9c400acb8f81d3f618108d9d3449165e3dffc5e63f60cb4cb186e74778c",
+    "client_order_id": "mf1:fkjvcqph32yyl72ezkx5z2gydolm2mnt4r43ohz3",
+    "commitment": "f00d9a5919a5c01bf4aa0a51cc1933c9c94e6cfe46cea0df546e79afa4896b23",
+    "event_seq": 5385006,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_wvgz2556vxgdzd7vhkebve2kkm",
+    "seq": 1,
+    "server_time": "2026-12-28T23:00:32.359282Z",
+    "signature": "lqzbQuhuMFrXtL2FhHtRQqLQrfgsRg5/clLWZlHj2y0MyBjzQeVxHIRO05dMUoJqF0xutI2hIRCYT2VidtdMDg==",
+    "version": 1
+  }
+}
