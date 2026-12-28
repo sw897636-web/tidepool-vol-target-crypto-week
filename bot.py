@@ -45,7 +45,7 @@ STATE_PATH = Path(os.environ.get("MF_STATE", str(Path(__file__).with_name("bot-s
 COINS = ("BTC", "ETH", "SOL")
 SYMBOL = {c: c + "-PERP.HYPERLIQUID" for c in COINS}
 KRAKEN_PAIR = {"BTC": "XBTUSD", "ETH": "ETHUSD", "SOL": "SOLUSD"}
-QTY_DECIMALS = {"BTC": 5, "ETH": 4, "SOL": 3}
+QTY_DECIMALS = {"BTC": 5, "ETH": 4, "SOL": 2}
 
 RACE_END = datetime(2027, 1, 4, 21, 54, tzinfo=timezone.utc)
 TAPER_START = datetime(2027, 1, 4, 14, 0, tzinfo=timezone.utc)
@@ -218,6 +218,7 @@ def place_order(state: State, coin: str, side: str, qty: float) -> bool:
         "side": side,
         "type": "market",
         "qty": format(qty, "." + str(decimals) + "f"),
+        "time_in_force": "gtc",
     }
     try:
         body = http_json(API + "/v1/orders", payload=order, auth=True, tries=2)
